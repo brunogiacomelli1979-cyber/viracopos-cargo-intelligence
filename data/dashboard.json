@@ -1,31 +1,31 @@
 {
   "versao": "2.0.0",
-  "gerado_em_utc": "2026-11-13T17:42:44.180650+00:00",
+  "gerado_em_utc": "2026-12-14T01:52:26.156620+00:00",
   "modo_compilacao": "online",
   "contexto": "Carga física, valor FOB e peso líquido têm coberturas distintas.",
   "coleta_bcb": {
     "selic_meta_pct_aa": {
       "status": "ok",
-      "competencia": "2026-10",
-      "coletado_em_utc": "2026-11-13T17:42:44.180650+00:00",
-      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01%2F09%2F2025&dataFinal=31%2F10%2F2026",
-      "sha256": "0dee0e4a2b8e90d83bf4993abdf7560e3cfb3cdc51cdf871cc062fc5b426b3a7",
+      "competencia": "2026-11",
+      "coletado_em_utc": "2026-12-14T01:52:26.156620+00:00",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01%2F10%2F2025&dataFinal=30%2F11%2F2026",
+      "sha256": "328b5cf15f63a81b2328aa01a2a754f827e800add0bef38e9ab89eb9b3ae9071",
       "registros": 426
     },
     "dolar_venda_medio_brl": {
       "status": "ok",
-      "competencia": "2026-10",
-      "coletado_em_utc": "2026-11-13T17:42:44.180650+00:00",
-      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01%2F09%2F2025&dataFinal=31%2F10%2F2026",
-      "sha256": "38f8882826ee20e0d25a14b6f3d3470e404ebbb8cef88d53473857172197a867",
-      "registros": 294
+      "competencia": "2026-11",
+      "coletado_em_utc": "2026-12-14T01:52:26.156620+00:00",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01%2F10%2F2025&dataFinal=30%2F11%2F2026",
+      "sha256": "1404accc61bd4282724133f718a0092aedc751dc2fea30698799386c4f6849b3",
+      "registros": 291
     },
     "ipca_pct_mes": {
       "status": "ok",
-      "competencia": "2026-10",
-      "coletado_em_utc": "2026-11-13T17:42:44.180650+00:00",
-      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01%2F09%2F2025&dataFinal=31%2F10%2F2026",
-      "sha256": "edecfdbeb45b5a1d5a7d69748d2abfbd495f430728b1c966638ba1f63d9fe5b7",
+      "competencia": "2026-11",
+      "coletado_em_utc": "2026-12-14T01:52:26.156620+00:00",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01%2F10%2F2025&dataFinal=30%2F11%2F2026",
+      "sha256": "5f01bfd9d934c102ca39c9e7b60b463f6daa0015ebd07b68b64fef51bd7195c8",
       "registros": 14
     }
   },
@@ -33,17 +33,17 @@
     "comex": {
       "status": "falha; histórico preservado",
       "erro": "Command '['/usr/bin/curl', '-L', '--fail', '--silent', '--show-error', '--connect-timeout', '20', '--max-time', '90', 'https://balanca.mdic.gov.br/balanca/bd/tabelas/VIA.csv']' returned non-zero exit status 60.",
-      "tentativa_em_utc": "2026-11-13T17:42:44.180650+00:00"
+      "tentativa_em_utc": "2026-12-14T01:52:26.156620+00:00"
     },
     "brasil": {
       "status": "falha; histórico preservado",
-      "erro": "HTTPS indisponível: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>; curl: curl: (60) SSL certificate problem: unable to get local issuer certificate\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the web page mentioned above.",
-      "tentativa_em_utc": "2026-11-13T17:42:44.180650+00:00"
+      "erro": "HTTPS indisponível: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>; curl: curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20)\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the webpage mentioned above.",
+      "tentativa_em_utc": "2026-12-14T01:52:26.156620+00:00"
     },
     "viracopos": {
       "status": "falha; histórico preservado",
-      "erro": "HTTPS indisponível: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>; curl: curl: (60) SSL certificate problem: unable to get local issuer certificate\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the web page mentioned above.",
-      "tentativa_em_utc": "2026-11-13T17:42:44.180650+00:00"
+      "erro": "HTTPS indisponível: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>; curl: curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20)\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the webpage mentioned above.",
+      "tentativa_em_utc": "2026-12-14T01:52:26.156620+00:00"
     }
   },
   "metadados": {
@@ -263,7 +263,7 @@
     },
     "macro": {
       "fonte_original": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.{codigo}/dados",
-      "coletado_em_utc": "2026-11-13T17:42:44.180650+00:00",
+      "coletado_em_utc": "2026-12-14T01:52:26.156620+00:00",
       "unidades": {
         "selic_meta_pct_aa": "% a.a.",
         "dolar_venda_medio_brl": "R$/US$",
@@ -275,30 +275,30 @@
       "limitacoes": "Disponibilidade por indicador pode diferir. Meses ausentes não são interpolados. Requisições limitadas a menos de 10 anos; backfill anterior requer consultas adicionais. Não implica causalidade.",
       "status": "validado",
       "referencia_inicial": "2022-01",
-      "referencia_final": "2026-10",
+      "referencia_final": "2026-11",
       "coletas_por_serie": {
         "dolar_venda_medio_brl": {
           "status": "ok",
-          "competencia": "2026-10",
-          "coletado_em_utc": "2026-11-13T17:42:44.180650+00:00",
-          "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01%2F09%2F2025&dataFinal=31%2F10%2F2026",
-          "sha256": "38f8882826ee20e0d25a14b6f3d3470e404ebbb8cef88d53473857172197a867",
-          "registros": 294
+          "competencia": "2026-11",
+          "coletado_em_utc": "2026-12-14T01:52:26.156620+00:00",
+          "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01%2F10%2F2025&dataFinal=30%2F11%2F2026",
+          "sha256": "1404accc61bd4282724133f718a0092aedc751dc2fea30698799386c4f6849b3",
+          "registros": 291
         },
         "selic_meta_pct_aa": {
           "status": "ok",
-          "competencia": "2026-10",
-          "coletado_em_utc": "2026-11-13T17:42:44.180650+00:00",
-          "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01%2F09%2F2025&dataFinal=31%2F10%2F2026",
-          "sha256": "0dee0e4a2b8e90d83bf4993abdf7560e3cfb3cdc51cdf871cc062fc5b426b3a7",
+          "competencia": "2026-11",
+          "coletado_em_utc": "2026-12-14T01:52:26.156620+00:00",
+          "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01%2F10%2F2025&dataFinal=30%2F11%2F2026",
+          "sha256": "328b5cf15f63a81b2328aa01a2a754f827e800add0bef38e9ab89eb9b3ae9071",
           "registros": 426
         },
         "ipca_pct_mes": {
           "status": "ok",
-          "competencia": "2026-10",
-          "coletado_em_utc": "2026-11-13T17:42:44.180650+00:00",
-          "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01%2F09%2F2025&dataFinal=31%2F10%2F2026",
-          "sha256": "edecfdbeb45b5a1d5a7d69748d2abfbd495f430728b1c966638ba1f63d9fe5b7",
+          "competencia": "2026-11",
+          "coletado_em_utc": "2026-12-14T01:52:26.156620+00:00",
+          "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01%2F10%2F2025&dataFinal=30%2F11%2F2026",
+          "sha256": "5f01bfd9d934c102ca39c9e7b60b463f6daa0015ebd07b68b64fef51bd7195c8",
           "registros": 14
         }
       }
@@ -27427,6 +27427,12 @@
       "selic_meta_pct_aa": 13.75,
       "dolar_venda_medio_brl": 5.1294,
       "ipca_pct_mes": 0.14
+    },
+    {
+      "mes": "2026-11",
+      "selic_meta_pct_aa": 13.75,
+      "dolar_venda_medio_brl": 5.664468,
+      "ipca_pct_mes": 0.36
     }
   ]
 }
